@@ -1,0 +1,5 @@
+Anima upstream: sepiablue-ai/anima-cpu 0e394ff0858e567723b653339bf0c8b6ed8f849c
+Engine: sepiablue-ai/stable-diffusion.cpp c449be7456c99cf9799ea38de7a3931758d34505 (modified)
+ggml: leejet/ggml 5db9ef67837ac4595b7d1470ef8070bf6c69b0f3 (modified)
+Fast AVX2 kernels: robustonian/anima-cpu adapted; see docs/fork-avx2-windows.md (patch hashes)
+wxWidgets 3.2.12 official ZIP SHA256 1F7EC935DDDBBA5CF454795DC255EF1E21C668533F5A5951A6034F2949C80433
